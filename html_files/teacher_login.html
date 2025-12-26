@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Login</title>
+    <link rel="stylesheet" href="../css_files/teacher_login.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="header-left">
+        <a href="Introdunction.html">
+            <img src="../images/logo.jpg" alt="LMS Logo" class="header-logo">
+        </a>
+        <h2>Edu LMS</h2>
+    </div>
+
+    <div class="header-center">
+        <h1>Teacher Login</h1>
+    </div>
+</header>
+
+<div class="login-container">
+    <p>Please enter your teacher credentials to log in.</p>
+
+    <input type="text" placeholder="Teacher Username" id="teacherUsername">
+    <input type="password" placeholder="Password" id="teacherPassword">
+
+    <button onclick="teacherLogin()">Login</button>
+</div>
+
+<p>If you don't have a teacher account, please sign up first.</p>
+
+<nav class="main-nav">
+    <a href="teacher_signin.html">Sign Up</a>
+</nav>
+
+<script src="../js_files/teacher_login.js"></script>
+</body>
+</html>

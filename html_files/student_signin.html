@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Sign Up</title>
+    <link rel="stylesheet" href="../css_files/student_signin.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="header-left">
+        <a href="Introdunction.html">
+            <img src="../images/logo.jpg" alt="LMS Logo" class="header-logo">
+        </a>
+        <h2>Edu LMS</h2>
+    </div>
+
+    <div class="header-center">
+        <h1>Student Sign Up</h1>
+    </div>
+</header>
+
+
+<div class="signin-container">
+    <p>Please fill in the details to create a student account.</p>
+
+    <input type="text" id="signup-username" placeholder="Student Username">
+    <input type="email" id="signup-email" placeholder="Student Email">
+    <input type="password" id="signup-password" placeholder="Password">
+    <input type="password" id="signup-confirm" placeholder="Confirm Password">
+    
+    <button onclick="signupStudent()">Sign Up</button>
+</div>
+
+<p>If you already have a student account, please log in.</p>
+<p>Thank you!</p>
+
+<nav class="main-nav">
+    <a href="student_login.html">Login</a>
+</nav>
+<script src="../js_files/student_signin.js"></script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LMS Portal</title>
+  <link rel="stylesheet" href="../css_files/homepage.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header-left">
+      <a href="Introdunction.html" class="home-icon">
+        <img src="../images/logo.jpg" alt="Home">
+      </a>
+    </div>
+    <div class="header-center">
+      <h1>Welcome</h1>
+      <p class="student-id">ID: 2500030167</p>
+    </div>
+    <div class="header-right">
+      <a href="student_login.html" class="logout">Logout</a>
+    </div>
+  </header>
+
+  <!-- Container with two panels -->
+  <div class="container">
+    <!-- Left Panel (Navigation) -->
+    <nav class="left-panel">
+      <a href="homepage.html">Homepage</a>
+      <a href="Mycourses.html">My Courses</a>
+      <a href="academic_calendar.html">Academic Calendar</a>
+      <a href="Profle.html">My Profile</a>
+    </nav>
+
+    <!-- Right Panel -->
+    <main class="right-panel">
+      <!-- Welcome Tiles -->
+      <section class="tiles">
+        <article class="tile">
+          <div class="tile-icon">📘</div>
+          <div class="tile-info">
+            <h3>Journals & Conferences</h3>
+            <p class="count">0</p>
+          </div>
+        </article>
+        <article class="tile">
+          <div class="tile-icon">🏆</div>
+          <div class="tile-info">
+            <h3>Awards & Recognitions</h3>
+            <p class="count">0</p>
+          </div>
+        </article>
+        <article class="tile">
+          <div class="tile-icon">🎤</div>
+          <div class="tile-info">
+            <h3>Workshops, Seminars & Guest Lectures</h3>
+            <p class="count">0</p>
+          </div>
+        </article>
+        <article class="tile">
+          <div class="tile-icon">🧪</div>
+          <div class="tile-info">
+            <h3>Projects & Consultancy</h3>
+            <p class="count">0</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- My Courses Section -->
+      <section class="courses-preview">
+        <h2>My Courses</h2>
+        <div id="courses-container"></div>
+      </section>
+
+      <!-- Profile Summary -->
+      <section class="profile-summary">
+        <h2>User Profile</h2>
+        <p><strong>Name:</strong> NILAM KOUSHIK SAI GANESH</p>
+        <p><strong>Email:</strong> acc@gmail.com</p>
+        <p><strong>Role:</strong> Student</p>
+        <p><strong>Academic Year:</strong> 2025</p>
+      </section>
+
+      <!-- Academic Calendar -->
+      <section class="calendar-preview">
+        <h2>Academic Calendar 2025–2026</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Event</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>June 10, 2025</td><td>Semester I Begins</td></tr>
+            <tr><td>August 15, 2025</td><td>Independence Day (Holiday)</td></tr>
+            <tr><td>October 2, 2025</td><td>Gandhi Jayanti (Holiday)</td></tr>
+            <tr><td>November 25, 2025</td><td>Mid-Semester Exams</td></tr>
+            <tr><td>December 20, 2025</td><td>Winter Break Begins</td></tr>
+            <tr><td>January 5, 2026</td><td>Semester II Begins</td></tr>
+            <tr><td>March 15, 2026</td><td>Final Exams</td></tr>
+            <tr><td>April 1, 2026</td><td>Semester Ends</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+
+  <!-- My Courses JS -->
+  <script>
+    const courses = [
+      { title: "Web Development", teacher: "Dr. V Deepak", status: "Ongoing", progress: "40%", action: "Continue Course" },
+      { title: "Java Programming", teacher: "Prof. A Kumar", status: "Not Started", progress: "0%", action: "Start Course" },
+      { title: "English Language", teacher: "Ms. R Sharma", status: "Ongoing", progress: "65%", action: "Continue Course" },
+      { title: "Design Thinking and Innovation", teacher: "Mr. S Patel", status: "Completed", progress: "100%", action: "View Certificate" },
+      { title: "Mathematics", teacher: "Dr. M Rao", status: "Ongoing", progress: "75%", action: "Continue Course" }
+    ];
+
+    const container = document.getElementById("courses-container");
+
+    courses.forEach(course => {
+      const courseDiv = document.createElement("div");
+      courseDiv.className = "course";
+
+      courseDiv.innerHTML = `
+        <h3>${course.title}</h3>
+        <p><b>Teacher:</b> ${course.teacher}</p>
+        <p><b>Status:</b> ${course.status}</p>
+        <p><b>Progress:</b> ${course.progress}</p>
+        <button>${course.action}</button>
+      `;
+
+      container.appendChild(courseDiv);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Courses</title>
+    <link rel="stylesheet" href="../css_files/Mycorses.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+    <div class="header-left">
+        <a href="Homepage.html">
+            <img src="../images/logo.jpg" alt="LMS Logo">
+        </a>
+    </div>
+
+    <div class="header-center">
+        <h1>My Courses</h1>
+    </div>
+
+    <div class="header-right">
+        <a href="student_login.html" class="logout">Logout</a>
+    </div>
+</header>
+
+<!-- Main Layout -->
+<div class="container">
+
+    <!-- Left Sidebar -->
+    <nav class="left-panel">
+        <a href="homepage.html">Homepage</a>
+        <a href="Mycourses.html">My Courses</a>
+        <a href="academic_calendar.html">Academic Calendar</a>
+        <a href="Profle.html">My Profile</a>
+    </nav>
+
+    <!-- Right Content -->
+    <main class="right-panel">
+
+        <h1 class="page-title">Course Submission Portal</h1>
+
+        <!-- Courses loaded by JS -->
+        <div class="course-container" id="courseContainer"></div>
+
+    </main>
+</div>
+
+<!-- Upload Popup -->
+<div class="popup" id="uploadPopup">
+    <div class="popup-box">
+        <h2 id="popupTitle">Submit Your Work</h2>
+        <input type="file" id="fileInput">
+        <div>
+            <button id="submitFile">Submit</button>
+            <button class="close-btn" onclick="closePopup()">Close</button>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript -->
+<script src="../js_files/Mycourses.js"></script>
+
+</body>
+</html>

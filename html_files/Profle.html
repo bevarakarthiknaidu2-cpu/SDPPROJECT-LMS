@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LMS User Profile</title>
+  <link rel="stylesheet" href="../css_files/Profile.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="header-left">
+    <a href="Introdunction.html">
+      <img src="../images/logo.jpg" alt="LMS Logo" class="logo">
+    </a>
+  </div>
+  <div class="header-center">
+    <h1>User Profile</h1>
+  </div>
+  <div class="header-right">
+    <a href="student_login.html" class="logout">Logout</a>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- Left Panel (Navigation Only) -->
+  <aside class="left-panel">
+    <nav class="sidebar-nav">
+      <a href="homepage.html">Homepage</a>
+      <a href="Mycourses.html">My Courses</a>
+      <a href="academic_calendar.html">Academic Calendar</a>
+      <a href="Profle.html">My Profile</a>
+    </nav>
+  </aside>
+
+  <!-- Right Panel (Main Content + Profile) -->
+  <main class="right-panel content">
+
+    <!-- Profile Card -->
+    <section class="profile-card">
+      <img src="../images/img-7.jpg" alt="Profile Photo">
+      <h2>Karthik Naidu</h2>
+      <p class="role">Student</p>
+      <div class="info">
+        <p><strong>Email:</strong> acc@gmail.com</p>
+        <p><strong>Academic Year:</strong> 2025</p>
+      </div>
+    </section>
+
+    <!-- Login Activity Card -->
+    <section class="card">
+      <h3>Login Activity</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Device</th>
+            <th>IP</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2025-11-10</td>
+            <td>Chrome</td>
+            <td>123.45.67.89</td>
+          </tr>
+          <tr>
+            <td>2025-11-09</td>
+            <td>Safari</td>
+            <td>123.45.67.89</td>
+          </tr>
+          <tr>
+            <td>2025-11-08</td>
+            <td>Edge</td>
+            <td>123.45.67.89</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Reports & Notifications -->
+    <section class="card">
+      <h3>Reports & Notifications</h3>
+      <div class="report success">Monthly Activity: 95% login success rate</div>
+      <div class="report warning">Security Alert: Unrecognized login blocked</div>
+      <div class="report info">Usage Summary: No pending issues</div>
+    </section>
+
+  </main>
+</div>
+
+</body>
+</html>

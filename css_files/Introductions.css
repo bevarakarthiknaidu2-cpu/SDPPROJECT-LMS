@@ -1,0 +1,251 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body background */
+body {
+    background-color: #f0f8ff; /* Light sky-blue */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: linear-gradient(135deg, #4facfe, #00f2fe); /* Sky-blue gradient */
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+header .logo img {
+    display: block;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+header nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* INTRODUCTION SECTION */
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 40px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.text-box {
+    max-width: 500px;
+}
+
+.text-box h1 {
+    font-size: 40px;
+    color: #4facfe; /* Sky-blue */
+    margin-bottom: 15px;
+}
+
+.text-box p {
+    font-size: 18px;
+    color: #555;
+}
+
+/* IMAGE */
+.container img {
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* COURSES SECTION */
+.courses-section {
+    padding: 50px 40px;
+    background-color: #e0f7ff; /* Light sky-blue tint */
+}
+
+.courses-section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 32px;
+    color: #007acc; /* Darker blue */
+}
+
+.courses-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.course-card {
+    background: white;
+    padding: 20px;
+    width: 280px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.course-card h3 {
+    margin-bottom: 10px;
+    color: #00aaff; /* Sky-blue heading */
+}
+
+.course-card p {
+    color: #555;
+    font-size: 15px;
+}
+
+/* ROLE SELECTION NAV */
+.main-nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 50px 0;
+    flex-wrap: wrap;
+}
+
+.role-box {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.role-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.role-box h2 {
+    margin-bottom: 20px;
+    color: #007acc; /* Sky-blue heading */
+}
+
+.role-box button {
+    margin: 5px;
+    padding: 10px 20px;
+    border: none;
+    background: linear-gradient(135deg, #4facfe, #00f2fe); /* Sky-blue gradient */
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.role-box button a {
+    color: white;
+    text-decoration: none;
+}
+
+.role-box button:hover {
+    background: linear-gradient(135deg, #00d4ff, #007acc);
+}
+
+/* ABOUT SECTION */
+.about-section {
+    padding: 50px 40px;
+    background-color: #e0f7ff; /* Light sky-blue tint */
+}
+
+.about-section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #007acc; /* Sky-blue */
+    font-size: 30px;
+}
+
+.about-section p {
+    margin-bottom: 15px;
+    font-size: 16px;
+    color: #555;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 900px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .text-box {
+        max-width: 100%;
+    }
+
+    .courses-container {
+        justify-content: center;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 15px 20px;
+    }
+
+    .main-nav {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .role-box {
+        width: 80%;
+    }
+}
+
+/* Contact Button Style */
+.contact-btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background: linear-gradient(135deg, #4facfe, #00f2fe); /* Sky-blue gradient */
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.contact-btn:hover {
+    background: linear-gradient(135deg, #00d4ff, #007acc); /* Darker sky-blue on hover */
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
